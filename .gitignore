@@ -1,5 +1,6 @@
 node_modules/
 dist/
+node-compile-cache/
 coverage/
 *.log
 .DS_Store
